@@ -108,3 +108,45 @@ public static <A extends Annotation> A find(AnnotatedElement elem, Class<A> type
     int diff = Util.<Integer, String>compare(l1, l2); // 메서드 이름이 바로 이어질 때
 }
 ```
+
+<br/>
+
+## 콤마/구분자 세미콜론의 뒤에만 공백 삽입
+* 콤마(`,`)와 반복문(`while`, `for`)의 구분자로 쓰이는 세미콜론(`;`)에는 뒤에만 공백을 삽입한다.
+
+_나쁜 예_
+```java
+for (int i = 0;i < length;i++) {
+    display(level,message,i)
+}
+```  
+
+_좋은 예_
+```java
+for (int i = 0; i < length; i++) {
+    display(level, message, i)
+}
+```
+
+<br/>
+
+## 콜론의 앞 뒤에 공백 삽입
+* 반복문과 삼항연산자에서 콜론(`:`)의 앞 뒤에는 공백을 삽입한다. 
+* 라벨 선언 뒤에는 아무런 문자열이 없으므로 앞에만 공백을 삽입한다.
+
+_좋은 예_
+```java
+for (Customer customer : visitedCustomers) {
+    AccessPattern pattern = isAbnormal(accessLog) ? AccessPattern.ABUSE : AccessPattern.NORMAL;
+    int grade = evaluate(customer, pattern);
+
+    switch (grade) {
+        case GOLD :
+            sendSms(customer);
+        case SILVER :
+            sendEmail(customer);
+        default :
+            inreasePoint(customer)
+    }
+}
+```
