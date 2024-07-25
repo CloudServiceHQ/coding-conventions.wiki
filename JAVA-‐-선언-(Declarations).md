@@ -98,3 +98,37 @@ _좋은 예_
 public int height;
 public int weight;
 ```
+
+<br/>
+
+## 배열에서 대괄호는 타입 뒤에 선언
+* 배열 선언에 오는 대괄호(`[]`)는 타입의 바로 뒤에 붙인다. 
+* 변수명 뒤에 붙이지 않는다.
+
+_나쁜 예_
+```java
+public String names[];
+```  
+
+_좋은 예_
+```java
+public String[] names;
+```
+
+<br/>
+
+## `long`형 값의 마지막에 `L`붙이기
+* long형의 숫자에는 마지막에 대문자 'L’을 붙인다.
+* 소문자 `l`보다 숫자 `1`과의 차이가 커서 가독성이 높아진다.
+
+_나쁜 예_
+```java
+public long base = 54423234211l;
+```  
+
+_좋은 예_
+```java
+public long base = 54423234211L;
+```
+
+<br/>
