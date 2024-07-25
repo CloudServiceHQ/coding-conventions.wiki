@@ -50,9 +50,9 @@ public class MemberSearchConditionParser {
 
 ## 닫는 중괄호와 같은 줄에 `else`, `catch`, `finally`, `while` 선언
 * 아래의 키워드는 닫는 중괄호(`}`) 와 같은 줄에 쓴다.
-* else
-* catch, finaly
-* do-while 문에서의 while 
+  * else
+  * catch, finaly
+  * do-while 문에서의 while 
 
 _나쁜 예_
 ```java
