@@ -11,3 +11,39 @@
 
 ## 줄바꿈 후 추가 들여쓰기
 * 줄바꿈 이후 이어지는 줄에서는 최초 시작한 줄에서보다 적어도 1단계의 들여쓰기를 더 추가한다. 
+
+_좋은 예_
+```java
+AbstractAggregateRootTest.AggregateRoot proxyAggregateRoot =
+        em.getReference(AbstractAggregateRootTest.AggregateRoot.class, aggregateRoot.getId());
+```
+
+<br/>
+
+## 줄바꿈 허용 위치
+* 가독성을 위해 줄을 바꾸는 위치는 다음 중의 하나로 한다.
+* `extends` 선언 후
+* `implements` 선언 후
+* `throws` 선언 후
+* 시작 소괄호(`(`) 선언 후
+* 콤마(`,`) 후
+* `.` 전
+* 연산자 전
+```
++, -, *, /, %
+
+==, !=, >=, >,⇐, <, &&, ||
+
+&, |, ^, >>>, >>, <<, ?
+```
+* `instanceof` 전 
+
+_좋은 예_
+```java
+public boolen isAbnormalAccess (
+    User user, AccessLog log) {
+
+    String message = user.getId() + "|" | log.getPrefix()
+        + "|" + SUFFIX;
+}
+```
