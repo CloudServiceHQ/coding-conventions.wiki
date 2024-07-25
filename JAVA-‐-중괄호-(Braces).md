@@ -9,3 +9,39 @@
 * 줄의 마지막에서 시작 중괄호`{`를 쓰고 열고 새줄을 삽입한다. 
 * 블럭을 마친후에는 새줄 삽입 후 중괄호`}`를 닫는다. 
 
+_나쁜 예_
+```java
+public class MemberSearchConditionParser
+{
+    public boolean isValidName(String name)
+    {
+        if (name == null)
+        {
+            return false;
+        }
+
+        for (char ch : name.toCharArray())
+        {
+             ....
+        }
+        return true;
+    }
+}
+```  
+
+_좋은 예_
+```java
+public class MemberSearchConditionParser {
+    public boolean isValidName(String name){
+        if (name == null){
+            return false;
+        }
+
+        for (char ch : name.toCharArray()){
+             ....
+        }
+
+        return true;
+    }
+}
+```
