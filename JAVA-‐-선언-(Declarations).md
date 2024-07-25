@@ -35,7 +35,7 @@ public class ProductDto {
 <br/>
 
 ## static import에만 와일드 카드 허용
-* 클래스를 import할때는 와일드카드(*) 없이 모든 클래스명을 다 쓴다.
+* 클래스를 import할때는 와일드카드(`*`) 없이 모든 클래스명을 다 쓴다.
 * `static import`에서는 와일드카드를 허용한다.
 
 _나쁜 예_
