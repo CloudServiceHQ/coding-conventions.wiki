@@ -56,25 +56,25 @@ public class MemberSearchConditionParser {
 
 _나쁜 예_
 ```java
-if (line.startWith(WARNING_PREFIX)) {
-    return LogPattern.WARN;
+if (name.equals(USERNAME)) {
+    return new Member(name, ROLE_UER);
 }
-else if (line.startWith(DANGER_PREFIX)) {
-    return LogPattern.DANGER;
+else if (name.equals(ADMIN) {
+    return new Member(name, ROLE_ADMIN);
 }
 else {
-    return LogPattern.NORMAL;
+    return null;
 }
 ```  
 
 _좋은 예_
 ```java
-if (line.startWith(WARNING_PREFIX)) {
-    return LogPattern.WARN;
-} else if (line.startWith(DANGER_PREFIX)) {
-    return LogPattern.NORMAL;
+if (name.equals(USERNAME)) {
+    return new Member(name, ROLE_UER);
+} else if (name.equals(ADMIN) {
+    return new Member(name, ROLE_ADMIN);
 } else {
-    return LogPattern.NORMAL;
+    return null;
 }
 ```
 
@@ -117,4 +117,41 @@ do {
     write(line);
     line = readLine();
 } while (line != null);
+```
+
+<br/>
+
+## 빈 블럭에 새줄 없이 중괄호 닫기 허용
+* 내용이 없는 블럭을 선언할 때는 같은 줄에서 중괄호를 닫는 것을 허용한다.
+
+_좋은 예_
+```java
+public void move() {}
+```
+
+<br/>
+
+## 조건/반복문에 중괄호 필수 사용
+* 조건, 반복문이 한 줄로 끝더라도 중괄호를 활용한다. 
+* 이 문서에 언급된 중괄호의 전후의 공백, 제어문 앞 뒤의 새줄 규칙도 함께 고려한다.
+
+
+_나쁜 예_
+```java
+if (name == null) return false;
+
+for (String name : names) if (name == null) return false;
+```  
+
+_좋은 예_
+```java
+if (name == null) {
+	return false;
+}
+
+for (String name : names) {
+ 	if (name == null) {
+    	return false;
+     }
+}
 ```
