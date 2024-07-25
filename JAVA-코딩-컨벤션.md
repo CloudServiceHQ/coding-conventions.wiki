@@ -12,10 +12,161 @@
 
 _나쁜 예_
 ```java
- moohyungJasan (무형자산)
+moohyungJasan (무형자산)
 ```  
 
 _좋은 예_
 ```java
- intangibleAssets (무형자산)
+intangibleAssets (무형자산)
 ```
+
+<br/> 
+
+## 패키지 이름은 소문자로 구성
+* 패키지 이름은 소문자를 사용하여 작성한다. 
+* 단어별 구문을 위해 언더스코어(_)나 대문자를 섞지 않는다.
+
+_나쁜 예_
+```java
+package com.example.domainUrl  
+
+package com.example.domain_url
+```  
+
+_좋은 예_
+```java
+package com.example.domainurl
+```
+
+<br/> 
+
+
+## 클래스/인터페이스 이름에 대문자 카멜표기법 적용
+* 클래스 이름은 단어의 첫 글자를 대문자로 시작하는 대문자 카멜표기법(Upper camel case)을 사용한다. 파스칼표기법(Pascal case)으로도 불린다.  
+
+_나쁜 예_
+```java
+public class order  
+
+public class Memberreport
+```  
+
+_좋은 예_
+```java
+public class Order  
+
+public class MemberReport
+```
+
+<br/> 
+
+## 클래스 이름에 명사 사용
+* 클래스 이름은 명사나 명사절로 짓는다.  
+
+_나쁜 예_
+```java
+public class Move
+
+public class Create
+```  
+
+_좋은 예_
+```java
+public class Animal
+
+public class Dog
+```
+
+<br/> 
+
+## 인터페이스 이름에 명사/형용사 사용
+* 인터페이스(interface)의 이름은 명사/명사절로 혹은 형용사/형용사절로 짓는다.
+
+_좋은 예_
+```java
+public interface RowMapper
+
+public interface AutoClosable
+```
+
+<br/> 
+
+## 메서드 이름에 소문자 카멜표기법 적용
+* 메서드의 이름에는 첫 번째 단어를 소문자로 작성한다.
+* 이어지는 단어의 첫 글자를 대문자로 작성하는 소문자 카멜표기법(Lower camel case)를 사용한다.
+
+_나쁜 예_
+```java
+public void CreatePost(Post post)
+
+public void Removepost(Long postId)
+```  
+
+_좋은 예_
+```java
+public void createPost(Post post)  
+
+public void removePost(Long postId)
+```  
+
+<br/> 
+
+## 메서드 이름은 동사/전치사로 시작
+* 메서드명은 기본적으로는 동사로 시작한다. 
+* 다른 타입으로 전환하는 메서드나 빌더 패턴을 구현한 클래스의 메서드에는 전치사를 쓸 수 있다.   
+
+_나쁜 예_
+```java
+public void animalMove()  
+  
+public String nameGet()   
+
+```  
+
+_좋은 예_
+```java
+public void moveAnimal()  
+
+public String getName()  
+
+// 전환 메서드의 전치사
+toString() 
+
+// Builder 패턴 적용한 클래스의 메서드의 전치사
+withUserId(String id)
+```  
+
+<br/> 
+
+## 상수는 대문자와 언더스코어로 구성
+* 상태를 가지지 않는 자료형이면서 `static final`로 선언되어 있는 필드일 때를 상수로 간주한다.
+* 상수 이름은 대문자로 작성한다.
+* 복합어는 언더스코어(`_`)를 사용하여 단어를 구분한다.
+
+_좋은 예_
+```java
+public final String SUCCESS_SAVE_MESSAGE = "저장이 성공되었습니다";
+
+public final int UNLIMITED = -1;
+
+public final String POSTAL_CODE_EXPRESSION = "POST";
+```  
+
+<br/> 
+
+## 변수에 소문자 카멜표기법 적용
+* 상수가 아닌 클래스의 멤버변수/지역변수/메서드 파라미터에는 소문자 카멜표기법(Lower camel case)을 사용한다.
+
+_나쁜 예_
+```java
+private boolean IsAuthorized;
+  
+private String AccessToken;
+```  
+
+_좋은 예_
+```java
+private boolean isAuthorized;
+
+private String accessToken;
+```  
