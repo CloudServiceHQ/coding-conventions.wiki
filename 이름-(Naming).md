@@ -170,3 +170,35 @@ private boolean isAuthorized;
 
 private String accessToken;
 ```  
+
+<br/> 
+
+## Boolean 변수는 is · has · 조동사 · 동사원형으로 시작
+* bool 변수는 기본적으로는 is · has · 조동사 · 동사원형으로 시작한다.
+
+### is 용법
+### 1. is + 명사 
+* `(무엇)인가?`라는 뜻으로 쓰인다.  
+
+_좋은 예_
+```java
+// user는 학생인가?
+private boolean isStudent;
+```  
+
+<br/>
+
+### 2. is + 현재진행형 (~ing)
+* `~하는 중인가?`라는 뜻으로 쓰인다.  
+
+_좋은 예_
+```java
+// 실행 중인가?  
+private boolean isExecuting; 
+
+// 대기 중인가?
+private boolean isPending; 
+```  
+
+
+
