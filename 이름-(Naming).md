@@ -200,5 +200,44 @@ private boolean isExecuting;
 private boolean isPending; 
 ```  
 
+<br/>
 
+### 3. is + 형용사
+* is + 형용사/수동태절(`~ed`)로 짓는다.
 
+_좋은 예_
+```java
+private boolean isSelected;  
+
+private boolean isHidden;
+```  
+
+<br/>
+
+### has 용법
+### 1. has + 명사
+* `~를 가지고 있는가?`라는 뜻으로 쓰인다.  
+
+_좋은 예_
+```java
+// iCloud 계정을 가지고 있는가?
+private boolean hasICloudAccount;
+
+// video를 가지고 있는가?
+private boolean hasVideo;
+```  
+
+<br />
+
+### 2. has + 과거분사
+* `~가 유지되고 있는가?`라는 뜻으로 쓰인다.  
+* 현재 완료형인 경우 `과거에 완료된 것이 현재까지 유지가 되고 있다.`라는 뜻으로 쓰인다.  
+
+_좋은 예_
+```java
+// 연결되어 있는가?
+private boolean hasConnected;
+
+// 끝났는가?
+private boolean hasEnded;
+```  
