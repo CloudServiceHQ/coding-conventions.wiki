@@ -8,4 +8,93 @@
 * 여러 개의 클래스로 선언해야 한다면 내부 클래스로 선언한다.
 * 내부 클래스 선언 시 `static`으로 선언한다. 
 
+_나쁜 예_
+```java
+public class ProductDto {
+}
 
+class RequestDto{
+}
+
+class ResponseDto{
+}
+```  
+
+_좋은 예_
+```java
+public class ProductDto {
+   public static class RequestDto{
+   }
+
+   public static class ResponseDto{
+   }
+}
+```
+
+
+<br/>
+
+## static import에만 와일드 카드 허용
+* 클래스를 import할때는 와일드카드(*) 없이 모든 클래스명을 다 쓴다.
+* `static import`에서는 와일드카드를 허용한다.
+
+_나쁜 예_
+```java
+import java.util.*;
+```  
+
+_좋은 예_
+```java
+import java.util.List;
+import java.util.ArrayList;
+```
+
+<br/>
+
+## 애너테이션 선언 후 새줄 사용
+* 클래스, 인터페이스, 메서드, 생성자에 붙는 애너테이션은 선언 후 새줄을 사용한다. 
+* 이 위치에서도 파라미터가 없는 애너테이션 1개는 같은 줄에 선언할 수 있다.
+
+_좋은 예_
+```java
+@RequestMapping("/guests")
+public void findGuests() {}
+
+@Override public void destroy() {}
+```
+
+<br/>
+
+## 한 줄에 한 문장
+* 문장이 끝나는 `;` 뒤에는 새줄을 삽입한다. 
+* 한 줄에 여러 문장을 쓰지 않는다.
+
+_나쁜 예_
+```java
+public int height = 180; int weight = 72;
+
+public int height = 180, weight = 72;
+```  
+
+_좋은 예_
+```java
+public int height = 180;
+
+public int weight = 72;
+```
+
+<br/>
+
+## 하나의 선언문에는 하나의 변수만
+* 변수 선언문은 한 문장에서 하나의 변수만을 다룬다.
+
+_나쁜 예_
+```java
+public int height, weight;
+```  
+
+_좋은 예_
+```java
+public int height;
+public int weight;
+```
