@@ -173,8 +173,8 @@ private String accessToken;
 
 <br/> 
 
-## Boolean 변수는 is · has · 조동사 · 동사원형으로 시작
-* bool 변수는 기본적으로는 is · has · 조동사 · 동사원형으로 시작한다.
+## Boolean 변수는 is · has로 시작
+* bool 변수는 기본적으로는 is · has로 시작한다.
 
 ### is 용법
 ### 1. is + 명사 
@@ -241,3 +241,21 @@ private boolean hasConnected;
 // 끝났는가?
 private boolean hasEnded;
 ```  
+
+<br />
+
+## 임시 변수 외에는 1 글자 이름 사용 금지
+* 메서드 블럭 범위 이상의 생명 주기를 가지는 변수에는 1글자로 된 이름을 쓰지 않는다.
+* 반복문의 인덱스나 람다 표현식의 파라미터 등 짧은 범위의 임시 변수에는 관례적으로 1글자 변수명을 사용할 수 있다.
+
+_나쁜 예_
+```java
+Member m = new Member();
+```  
+
+_좋은 예_
+```java
+Member member = new Member();
+```  
+
+<br />
