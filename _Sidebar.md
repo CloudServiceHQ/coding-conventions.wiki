@@ -1,6 +1,10 @@
-# [[👨‍💻 코딩 컨벤션|코딩 컨벤션]]
+# [[Home 👨‍👩‍👧‍👦|Home]]
 
-## ✔ JAVA
+## [[👨‍💻 코딩 컨벤션|코딩 컨벤션]]
+
+<details>
+<summary><h3>✔ JAVA</h3></summary>
+<div markdown="1">
 
 * [[이름 (Naming)|JAVA ‐ 이름 (Naming)]]
 * [[선언 (Declarations)|JAVA ‐ 선언 (Declarations)]]
@@ -10,4 +14,5 @@
 * [[빈 줄(Blank lines)|JAVA ‐ 빈 줄(Blank lines)]]
 * [[공백 (Whitespace)|JAVA ‐ 공백 (Whitespace)]]
 
-## ✔ JS
+</div>
+</details>
