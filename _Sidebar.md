@@ -1,6 +1,6 @@
-##  👨‍💻 코딩 컨벤션 
+# 👨‍💻 코딩 컨벤션 
 <details>
-<summary><h3>✔ JAVA</h3></summary>
+<summary><h2>✔ JAVA</h2></summary>
 <div markdown="1">
 
 * [[이름 (Naming)|JAVA ‐ 이름 (Naming)]]
