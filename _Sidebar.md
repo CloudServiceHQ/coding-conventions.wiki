@@ -1,8 +1,6 @@
-# [[Home 👨‍👩‍👧‍👦|Home]]
+# [[👨‍💻 코딩 컨벤션|HOME]]
 
-## [[👨‍💻 코딩 컨벤션|코딩 컨벤션]]
-
-### ✔ JAVA
+## ✔ JAVA
 
 * [[이름 (Naming)|JAVA ‐ 이름 (Naming)]]
 * [[선언 (Declarations)|JAVA ‐ 선언 (Declarations)]]
