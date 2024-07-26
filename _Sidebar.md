@@ -2,4 +2,4 @@
 
 ## 📌 JAVA
 
-* [[이름 (Naming)|]]
+* [[이름 (Naming)|JAVA ‐ 이름 (Naming)]]
