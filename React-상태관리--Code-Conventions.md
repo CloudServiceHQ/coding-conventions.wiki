@@ -4,7 +4,6 @@
 
 <aside>
 💡 이 템플릿은 zustand, react-query에 대한 컨텍스트 및 지침을 제공합니다.
-파일 네이밍규칙 및 작성 위치는 [Code Style Guide](https://www.notion.so/Code-Style-Guide-4d342a870bc84ee4b5816282500893f6?pvs=21) [React Style Guide](https://www.notion.so/React-Style-Guide-47bc247adc214fd3ab0bf408eb0515f9?pvs=21)   페이지를 참고바랍니다.
 
 </aside>
 
