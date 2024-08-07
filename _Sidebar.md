@@ -14,6 +14,3 @@
 * [[JavaScript 컨벤션|JavaScript Code Conventions]]
 * [[React 컨벤션|React Code Conventions]]
 * [[상태관리 컨벤션|React 상태관리 Code Conventions]]
-
-
-* [[test|React 상태관리 Code Conventions]]
