@@ -11,6 +11,6 @@
 * [[공백 (Whitespace)|JAVA ‐ 공백 (Whitespace)]]
 
 ## ✔ JS / TS / React
-* [[JavaScript 컨벤션|JavaScript Code Conventions]]
-* [[React 컨벤션|React Code Conventions]]
-* [[상태관리 컨벤션|React 상태관리 Code Conventions]]
+* [[JavaScript|JavaScript Code Conventions]]
+* [[React|React Code Conventions]]
+* [[React-상태관리|React 상태관리 Code Conventions]]
